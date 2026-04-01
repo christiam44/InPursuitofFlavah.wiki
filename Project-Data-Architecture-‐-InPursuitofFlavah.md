@@ -35,5 +35,14 @@ Food Type: Which categorizes the type of cuisine customers can select from (e.g.
 
 Location: Organizes vendors by area.
 
+Live Link for other members to see the site temporarily (only works when my computer is on and site is running)
+
+Live Link: smoggy-arm.localsite.io
+
+username: scarecrow
+
+password: sweltering
+
+
 
 

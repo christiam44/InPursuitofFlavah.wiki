@@ -43,6 +43,8 @@ username: scarecrow
 
 password: sweltering
 
+Official live link for website hosted using infinityfree.com:
 
+https://[in-pursuit-of-flavah.gt.tc](https://in-pursuit-of-flavah.gt.tc/)/
 
 

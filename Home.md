@@ -21,3 +21,6 @@ Ellis Loubon  (816036770): Quality Assurance
 Responsibilities: Performed the quality assurance testing across all website features. Facilitated the rectification of any bugs or errors on the website or in the codebase.
 
 # In Pursuit of Flavah Live Link: 
+
+https://[in-pursuit-of-flavah.gt.tc](https://in-pursuit-of-flavah.gt.tc/)/
+

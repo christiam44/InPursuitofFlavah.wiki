@@ -2,12 +2,9 @@
 
 In Pursuit of Flavah was designed to serve as a digital hub for the exploration of the local culinary scene. The platform serves to tackle the problem of ‘decision paralysis’ by providing an experience different to the standard food review by turning it into a interactive recommendation engine.
 The site manages a detailed library of content categorised by food type and user ratings.
-Custom CMS logic will be implemented to allow users to filter through this library of data by
-utilising an approach similar to a ‘this or that’ game. Users will be provided with a direct path
-to their ideal recommendations for dining spots based on their real-time preferences which
-they provided via the feature.
+Custom CMS logic will be implemented to allow users to filter through this library of data by utilising an approach similar to a ‘this or that’ game. Users will be provided with a direct path to their ideal recommendations for dining spots based on their real-time preferences which they provided via the feature.
 
-The website also features a more traditional search function which further seeks to minimize the problem of ‘decision paralysis’ by featuring  a search function
+The website also features a more traditional search function which further seeks to minimize the problem of ‘decision paralysis’ by featuring  a search function. 
 
 # Project Team Description
 
@@ -43,12 +40,49 @@ The primary audience of the website consists of students at the UWI St.Augustine
 
 # # Content Structure
 
+##  Site Map
+
 The website utilizes a hierarchical menu structure for its navigation, ensuring that it is easy to use for new users. The site map is as follows.
 
-Home: A standard homepage with quick access links to different reviews and vendors that exist on the website. Also hosts a button that links to the interactive culinary decision game "This-or-That".
+Home (Landing Page): A standard homepage with quick access links to different reviews and vendors that exist on the website. Also hosts a button that links to the interactive culinary decision game "This-or-That".
 
-Vendors (Archive): A directory of all the food vendors registered on the site.
+Vendors : An archive of all the local food vendors registered on the site. When clicked, it takes you to the individual blog page of that specific vendor and allows you to leave a review/comment via a form at the bottom of the page. 
 
+Reviews : A archive of all the recently written reviews which can be clicked on to view each one individually.
+
+Food Map : Visual gallery hub that displays the venues of each of the restaurants that are registered on the website.
+
+This or That: An interactive culinary decision making game, designed to help users with the selection of their meal.
+
+
+## Content Types 
+
+## Custom Post Types:        
+
+* Vendors                  
+
+* Food Items               
+
+* Reviews
+
+The chosen digital content category chosen to represent these custom post types (CPTs) was blog posts and reviews.
+
+
+
+# Page Templates
+
+The achieve the layout of the website which is seen, the development team utilized the following templates:
+
+front-page.php: Serves as the landing page for the site and features a split-column design implemented to display the latest reviews and vendor spotlights.
+
+single-vendor.php: Displays vendor-specific metadata such as Price Range and Location. Utilizes a relational loop to display the menu items linked to a specific vendor.
+
+archive-vendors: Styled to display a community of local vendors and their food.
+
+single-review.php: Styled to display a single published review as long as the user is logged into the website.
+
+
+archive-reviews.php: Displays an archived list of reviews published by users in a card-based format.
 
 
 

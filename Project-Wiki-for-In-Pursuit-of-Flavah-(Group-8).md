@@ -41,4 +41,18 @@ The primary audience of the website consists of students at the UWI St.Augustine
 
 
 
+# # Content Structure
+
+The website utilizes a hierarchical menu structure for its navigation, ensuring that it is easy to use for new users. The site map is as follows.
+
+Home: A standard homepage with quick access links to different reviews and vendors that exist on the website. Also hosts a button that links to the interactive culinary decision game "This-or-That".
+
+Vendors (Archive): A directory of all the food vendors registered on the site.
+
+
+
+
+
+
+
 

@@ -24,3 +24,21 @@ Responsibilities: Performed the quality assurance testing across all website fea
 
 https://[in-pursuit-of-flavah.gt.tc](https://in-pursuit-of-flavah.gt.tc/)/
 
+
+#Website Goals
+
+## Intended Audience
+
+The primary audience of the website consists of students at the UWI St.Augustine and local residents of Trinidad and Tobago in large who are looking for an easy way to choose their meals.
+
+## Purpose of the website
+
+-To connect local vendors with a wider digital audience and provide them with the chance to showcase their restaurants and food.
+
+-Facilitating more efficient decision making as it relates to user's meal choices by providing them with an interactive experience.
+
+-To build a space for local food critics and casual enjoyers to share reviews of places they've eaten at and help other users make more informed choices.
+
+
+
+

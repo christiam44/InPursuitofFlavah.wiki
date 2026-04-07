@@ -88,7 +88,7 @@ archive-reviews.php: Displays an archived list of reviews published by users in 
 
 # Website Design
 
-The theme of the website is Nook by Automattic, found at https://wordpress.com/theme/nook. Despite the popularity of this theme is relatively low which is 30 reviews, it boasts a 4.5 stars rating. The theme, Nook, was chosen due to its classic, elegant and neat page style, which promoted the website to have a food-centric aesthetic with colorful imagery and user-friendly navigation. Additionally, with Nook's two column layout design, integrating the menu items along with the vendors and reviews was easy as well as emphasizing visual appeal and accessibility, making it attractive to a broad audience.
+The theme of the website is Nook by Automattic, found at https://wordpress.com/theme/nook. Despite the popularity of this theme is relatively low which is 30 reviews, it boasts a 4.5 stars rating. The theme, Nook, was chosen due to its classic, elegant and neat page style, which promoted the website to have a food-centric aesthetic with colorful imagery and user-friendly navigation. Additionally, with Nook's two column layout design, integrating the menu items along with the vendors and reviews were easy, as well as, emphasizing visual appeal and accessibility, making it attractive to a broad audience.
 
 
 

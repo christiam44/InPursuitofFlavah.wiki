@@ -86,7 +86,21 @@ archive-reviews.php: Displays an archived list of reviews published by users in 
 
 
 
+# Website Design
+
+The theme of the website is Nook by Automattic, found at https://wordpress.com/theme/nook. Despite the popularity of this theme is relatively low which is 30 reviews, it boasts a 4.5 stars rating. The theme, Nook, was chosen due to its classic, elegant and neat page style, which promoted the website to have a food-centric aesthetic with colorful imagery and user-friendly navigation. Additionally, with Nook's two column layout design, integrating the menu items along with the vendors and reviews was easy as well as emphasizing visual appeal and accessibility, making it attractive to a broad audience.
 
 
 
+# Functionality
+
+Queries were used to provide search functionality to find various menu items across each vendor, as well as, the vendors themselves. Additionally the "This or That" game utilizes queries to display the various menu items for the users to select and then display the final choice and the corresponding vendor.
+
+Users have a variety of roles that includes:
+
+* Visitors - Where users can visit the website and browse the content.
+
+* Registered Users - Where users have the ability to sign up and leave custom reviews on vendors.
+
+Searches were implemented across the site to allow users to quickly find specific menu items and vendors.
 

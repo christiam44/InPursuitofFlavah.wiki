@@ -38,7 +38,7 @@ The primary audience of the website consists of students at the UWI St.Augustine
 
 
 
-# # Content Structure
+# Content Structure
 
 ##  Site Map
 

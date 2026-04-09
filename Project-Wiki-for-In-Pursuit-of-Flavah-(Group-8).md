@@ -15,7 +15,7 @@ Varun Ramchune (816026884):  UI/UX Designer and Project Manager
 Responsibilities:  Handled the visual design and theme selection for the website. Outlined the conceptual design for the digital content types, Food Map, the interactive “This-or-That game”. Also assisted in the development of the "Food-Map" recommendation logic and the development of the homepage. Oversaw the completion of the project, kept deadlines and facilitated communication between the team.
 
 Ellis Loubon  (816036770): Quality Assurance
-Responsibilities: Performed the quality assurance testing across all website features. Facilitated the rectification of any bugs or errors on the website or in the codebase.
+Responsibilities: Performed the quality assurance testing across all website features. Facilitated the rectification of any bugs or errors on the website or in the codebase. Developed and implemented the custom live search plugin "flavah-search" that returns a list different food options registered on the site.
 
 # In Pursuit of Flavah Live Link: 
 

@@ -24,6 +24,12 @@ https://[in-pursuit-of-flavah.gt.tc](https://in-pursuit-of-flavah.gt.tc/)/
 
 #Website Goals
 
+To allow customers to write reviews based on their experiences at the specific vendors when logged in.
+
+To give vendors a platform to advertise their business and new food items as well as gain publicity.
+
+
+
 ## Intended Audience
 
 The primary audience of the website consists of students at the UWI St.Augustine and local residents of Trinidad and Tobago in large who are looking for an easy way to choose their meals.
@@ -96,13 +102,6 @@ The theme of the website is Nook by Automattic, found at https://wordpress.com/t
 
 Queries were used to provide search functionality to find various menu items across each vendor, as well as, the vendors themselves. Additionally the "This or That" game utilizes queries to display the various menu items for the users to select and then display the final choice and the corresponding vendor.
 
-Users have a variety of roles that includes:
-
-* Visitors - Where users can visit the website and browse the content.
-
-* Registered Users - Where users have the ability to sign up and leave custom reviews on vendors.
-
-Searches were implemented across the site to allow users to quickly find specific menu items and vendors.
 
 
 # User roles and permissions
@@ -111,5 +110,5 @@ Customers (Default role) - Allowed to view the vendors and interact with feature
 
 Admin- Full permissions. Can add vendors, delete reviews and update them.
 
-Vendors (Vendor Owners) - Can list new food items on the site.
+Vendors (Vendor Owners) - Can list new food items on the site. Admin assigns this role to the vendor if they have been approved.
 

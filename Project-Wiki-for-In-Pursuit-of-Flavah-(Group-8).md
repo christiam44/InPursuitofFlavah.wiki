@@ -9,10 +9,10 @@ The website also features a more traditional search function which further seeks
 # Project Team Description
 
 Christiam Alexander (816033783) : Lead Developer and System Architect
-Responsibilities: Managed the Git repository and developed the custom post types (CPTs) utilized for the website’s function within the mu-plugins environment. Developed the recommendation logic for the Food-Map and the This-or-That game . Handled the deployment of the live site through the use of InfinityFree.com
+Responsibilities: Managed the Git repository and developed the custom post types (CPTs) utilized for the website’s function within the mu-plugins environment. Developed the logic for the This-or-That game. Handled the deployment of the live site through the use of InfinityFree.com
 
 Varun Ramchune (816026884):  UI/UX Designer and Project Manager
-Responsibilities:  Handled the visual design and theme selection for the website. Outlined the conceptual design for the digital content types, Food Map, the interactive “This-or-That game”. Assisted with the development of the homepage. Oversaw the completion of the project, kept deadlines and  facilitated communication between the team.
+Responsibilities:  Handled the visual design and theme selection for the website. Outlined the conceptual design for the digital content types, Food Map, the interactive “This-or-That game”. Also assisted in the development of the "Food-Map" recommendation logic and the development of the homepage. Oversaw the completion of the project, kept deadlines and facilitated communication between the team.
 
 Ellis Loubon  (816036770): Quality Assurance
 Responsibilities: Performed the quality assurance testing across all website features. Facilitated the rectification of any bugs or errors on the website or in the codebase.

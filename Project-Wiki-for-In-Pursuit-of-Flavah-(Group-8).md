@@ -4,7 +4,7 @@ In Pursuit of Flavah was designed to serve as a digital hub for the exploration 
 The site manages a detailed library of content categorised by food type and user ratings.
 Custom CMS logic will be implemented to allow users to filter through this library of data by utilising an approach similar to a ‘this or that’ game. Users will be provided with a direct path to their ideal recommendations for dining spots based on their real-time preferences which they provided via the feature.
 
-The website also features a more traditional search function which further seeks to minimize the problem of ‘decision paralysis’ by featuring  a search function. 
+The website also features a more traditional search function which further seeks to minimize the problem of ‘decision paralysis’ by featuring a search function. 
 
 # Project Team Description
 

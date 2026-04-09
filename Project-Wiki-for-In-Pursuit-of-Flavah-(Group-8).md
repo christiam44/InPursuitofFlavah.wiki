@@ -104,3 +104,12 @@ Users have a variety of roles that includes:
 
 Searches were implemented across the site to allow users to quickly find specific menu items and vendors.
 
+
+# User roles and permissions
+
+Customers (Default role) - Allowed to view the vendors and interact with features as well as leave reviews for that vendor via the review form.
+
+Admin- Full permissions. Can add vendors, delete reviews and update them.
+
+Vendors (Vendor Owners) - Can list new food items on the site.
+

@@ -158,3 +158,13 @@ Ensure that the Advanced Custom Fields (ACF) or custom code for the 'Vendors', '
 Move flavah-search, flavah-map, flavah-game plugin files to a folder named plugins in wp-content to access functionality.
 
 
+# # Queries
+
+Showing a maximum of 5 reviews on the archive page at a time.
+
+Match a review to a specific vendor by attaching their name and logo to it.
+
+Display food items that match what is being searched in flava-search.
+
+Food-Map - Select 10 random created posts, and select 2 at a time to put side by side and eliminate one based on selection.
+
